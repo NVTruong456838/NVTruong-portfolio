@@ -1,0 +1,16 @@
+{
+  "name": "Nguyễn Văn Trường — Portfolio",
+  "short_name": "NVT Portfolio",
+  "description": "Portfolio cá nhân của Nguyễn Văn Trường — AI Engineer & Software Developer.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e8e6e1",
+  "theme_color": "#e8e6e1",
+  "icons": [
+    {
+      "src": "assets/images/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

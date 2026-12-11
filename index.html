@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e8e6e1">
+    <title>Nguyễn Văn Trường — AI Engineer &amp; Software Developer</title>
+    <meta name="description" content="Portfolio của Nguyễn Văn Trường — Sinh viên Công nghệ Thông tin, định hướng AI Engineer và Software Developer.">
+    <meta property="og:title" content="Nguyễn Văn Trường — AI Engineer &amp; Software Developer">
+    <meta property="og:description" content="Xây dựng ứng dụng thông minh thông qua AI, Backend Spring Boot và kỹ thuật phần mềm.">
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="vi_VN">
+    <link rel="icon" type="image/png" sizes="256x256" href="assets/images/favicon.png?v=2">
+    <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png?v=2">
+    <link rel="apple-touch-icon" href="assets/images/favicon.png?v=2">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Lora:ital,wght@0,600;1,500;1,600&family=Playpen+Sans:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+    <div class="portfolio-root" id="top">
+      <div class="scroll-progress" aria-hidden="true"></div>
+
+      <svg class="paper-grain" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <filter id="paperGrain">
+          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+          <feColorMatrix type="saturate" values="0"></feColorMatrix>
+        </filter>
+        <rect width="100%" height="100%" filter="url(#paperGrain)" opacity="0.45"></rect>
+      </svg>
+
+      <!-- Header / Sticky Navigation -->
+      <header class="site-nav">
+        <div class="wrap nav-in">
+          <a class="logo" href="#top" aria-label="Nguyễn Văn Trường, về đầu trang">
+            <b>Nguyễn Văn Trường</b>
+            <span>PORTFOLIO</span>
+          </a>
+
+          <nav class="nav-box" id="primary-nav" aria-label="Điều hướng chính">
+            <ul class="nav-links">
+              <li><a class="is-cur" href="#home">Trang chủ</a></li>
+              <li><a href="#about">Giới thiệu</a></li>
+              <li><a href="#work">Dự án</a></li>
+              <li><a href="#services">Chuyên môn</a></li>
+              <li><a href="#process">Quy trình</a></li>
+              <li><a href="#cv">CV</a></li>
+              <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+            <a class="btn-sketch" href="#contact">
+              Liên hệ ngay
+              <svg width="20" height="14" viewBox="0 0 22 14" aria-hidden="true">
+                <path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </nav>
+
+          <button class="burger" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="primary-nav">
+            <i></i>
+          </button>
+        </div>
+      </header>
+
+      <main id="main">
+        <!-- 1. Hero Scrapbook Stage -->
+        <section class="hero" id="home" aria-label="Giới thiệu tổng quan">
+          <div class="hero-stage">
+            <svg class="hero-string" viewBox="0 0 1200 670" preserveAspectRatio="none" aria-hidden="true">
+              <path class="ghost-line" d="M110 145 C 230 95, 360 110, 480 150"></path>
+              <path pathLength="1" d="M180 420 C 170 290, 260 190, 355 155 C 520 95, 760 70, 980 140 C 1060 170, 1080 310, 1020 430"></path>
+            </svg>
+
+            <aside class="hero-side-left" aria-label="Ghi chú nổi bật bên trái">
+              <div class="sticky-note n-yellow" style="--r:-5deg">
+                <span class="pin" aria-hidden="true"></span>
+                <div class="note-title">To-do hôm nay:</div>
+                <ul>
+                  <li><s>clean code</s> ✓</li>
+                  <li><s>REST API</s> ✓</li>
+                  <li>nghiên cứu AI!</li>
+                </ul>
+              </div>
+
+              <div class="sticky-note n-blue" style="--r:3deg">
+                <span class="pin is-blue" aria-hidden="true"></span>
+                <div>“Công nghệ hay luôn bắt đầu từ việc giải quyết bài toán thực tế.”</div>
+                <small>— note bàn học tập</small>
+              </div>
+
+              <div class="anno-box">
+                <b>Backend &amp; APIs</b>
+                Java, Spring Boot, Spring Data JPA, MySQL &amp; Postman.
+              </div>
+            </aside>
+
+            <div class="hero-center">
+              <span class="hero-kicker">
+                <span class="status-dot" aria-hidden="true"></span>
+                Đang học hỏi &amp; sẵn sàng kết nối
+              </span>
+
+              <h1 class="hero-word" aria-label="PORTFOLIO — Nguyễn Văn Trường, AI Engineer &amp; Software Developer">
+                <span class="row" aria-hidden="true">
+                  <span class="ltr">P</span><span class="ltr-dot"></span><span class="ltr">R</span><span class="ltr">T</span>
+                </span>
+                <span class="row" aria-hidden="true">
+                  <span class="ltr">F</span><span class="ltr">O</span><span class="ltr">L</span><span class="ltr">I</span><span class="ltr">O</span>
+                </span>
+              </h1>
+
+              <div class="hero-role">
+                <span class="hand">AI Engineer &amp; Software Developer</span>
+                <svg viewBox="0 0 260 18" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M4 11 C 70 4, 170 4, 256 9 M35 15 C 110 12, 180 12, 232 14"></path>
+                </svg>
+              </div>
+
+              <p class="hero-sub">
+                Xây dựng ứng dụng thông minh thông qua nền tảng lập trình hướng đối tượng, Backend Spring Boot và Machine Learning.
+              </p>
+
+              <div class="hero-actions">
+                <a class="btn-sketch is-dark" href="#work">
+                  Xem dự án
+                  <svg width="18" height="14" viewBox="0 0 22 14" aria-hidden="true">
+                    <path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+                <a class="btn-sketch" href="https://github.com/NVTruong456838" target="_blank" rel="noreferrer">
+                  GitHub Profile ↗
+                </a>
+                <a class="btn-sketch" href="#cv">
+                  Xem CV
+                </a>
+              </div>
+            </div>
+
+            <aside class="hero-side-right" aria-label="Ghi chú nổi bật bên phải">
+              <div class="sticky-note n-yellow" style="--r:4deg">
+                <span class="pin" aria-hidden="true"></span>
+                <div class="note-title">Nguyễn Văn <em>Trường</em></div>
+                <small>Hà Nội · HUMG từ 2022</small>
+              </div>
+
+              <div class="sticky-note n-pink" style="--r:-4deg">
+                <span class="pin is-blue" aria-hidden="true"></span>
+                <div class="note-title">Định hướng <em>AI &amp; SWE</em></div>
+                <small>Sẵn sàng thực tập · Backend / AI</small>
+              </div>
+
+              <div class="anno-box">
+                <b>AI &amp; Machine Learning</b>
+                Python, Machine Learning, Deep Learning trên Google Colab.
+              </div>
+            </aside>
+
+            <div class="hero-bottom">
+              <span class="anno-box">
+                <b>Software &amp; OOP</b>
+                Java, C++, Collection Framework, Git &amp; GitHub.
+              </span>
+
+              <a class="scroll-pill" href="#about">
+                <span class="mouse-icon" aria-hidden="true"></span>
+                Cuộn xuống để khám phá
+              </a>
+
+              <div class="stamp-badge" aria-hidden="true">
+                <svg viewBox="0 0 140 140">
+                  <defs>
+                    <path id="stampCircle" d="M70 70 m-52 0 a52 52 0 1 1 104 0 a52 52 0 1 1 -104 0"></path>
+                  </defs>
+                  <text>
+                    <textPath href="#stampCircle" textLength="322" lengthAdjust="spacingAndGlyphs">
+                      SẴN SÀNG HỢP TÁC • 2026 • AI &amp; SOFTWARE •
+                    </textPath>
+                  </text>
+                </svg>
+                <span class="stamp-core"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Marquee Strip -->
+        <div class="marqs" aria-hidden="true">
+          <div class="marq">
+            <div class="marq-track">
+              <div class="marq-group">
+                <span>AI &amp; MACHINE LEARNING</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>SPRING BOOT</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>REST API</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>JAVA &amp; PYTHON</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>MYSQL</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>DEEP LEARNING</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+              </div>
+              <div class="marq-group">
+                <span>AI &amp; MACHINE LEARNING</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>SPRING BOOT</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>REST API</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>JAVA &amp; PYTHON</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>MYSQL</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+                <span>DEEP LEARNING</span>
+                <svg class="marq-star" viewBox="0 0 20 20"><path d="M10 0 12.5 7.5 20 10 12.5 12.5 10 20 7.5 12.5 0 10 7.5 7.5z" fill="currentColor"></path></svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="marq is-alt">
+            <div class="marq-track">
+              <div class="marq-group">
+                <span>học qua thực hành</span><span>✦</span>
+                <span>kiến trúc rõ ràng, code sạch</span><span>✦</span>
+                <span>giải quyết bài toán thực tế</span><span>✦</span>
+                <span>sẵn sàng thực tập &amp; cộng tác</span><span>✦</span>
+              </div>
+              <div class="marq-group">
+                <span>học qua thực hành</span><span>✦</span>
+                <span>kiến trúc rõ ràng, code sạch</span><span>✦</span>
+                <span>giải quyết bài toán thực tế</span><span>✦</span>
+                <span>sẵn sàng thực tập &amp; cộng tác</span><span>✦</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. About Section -->
+        <section class="sec" id="about" aria-labelledby="about-title">
+          <div class="wrap about-grid">
+            <div class="pol-wrap" data-reveal="left">
+              <svg class="crown-doodle" viewBox="0 0 70 56" aria-hidden="true">
+                <path d="M8 46 L 4 12 L 22 28 L 34 4 L 46 26 L 64 10 L 60 46 Z"></path>
+              </svg>
+              <figure class="polaroid paper-sh">
+                <span class="tape" aria-hidden="true"></span>
+                <div class="polaroid-frame">
+                  <img src="assets/images/avatar.jpg" alt="Nguyễn Văn Trường — Sinh viên Công nghệ Thông tin">
+                </div>
+                <figcaption class="polaroid-cap">Trường · Hà Nội</figcaption>
+              </figure>
+            </div>
+
+            <div data-reveal style="--d:1">
+              <span class="kicker">Về mình</span>
+              <h2 class="h2" id="about-title">
+                Xin chào,<br>mình là <span class="mark">Nguyễn Văn Trường</span>
+              </h2>
+              <p class="lead">
+                Mình là sinh viên ngành Công nghệ Thông tin tại Đại học Mỏ - Địa chất (từ 2022), quan tâm sâu đến phát triển phần mềm và trí tuệ nhân tạo. Mình tập trung xây nền tảng vững về Java, Spring Boot, cơ sở dữ liệu cùng Machine Learning và Deep Learning thông qua các dự án thực hành.
+              </p>
+
+              <div class="chips" aria-label="Lĩnh vực trọng tâm">
+                <span class="chip">AI &amp; ML</span>
+                <span class="chip">Web &amp; Backend</span>
+                <span class="chip">Flutter App</span>
+                <span class="chip">PostgreSQL &amp; MySQL</span>
+              </div>
+
+              <div class="tools-row">
+                <b>Công cụ &amp; công nghệ:</b>
+                <span>Python</span><span aria-hidden="true">·</span>
+                <span>Java</span><span aria-hidden="true">·</span>
+                <span>Dart / Flutter</span><span aria-hidden="true">·</span>
+                <span>Flask &amp; Next.js</span><span aria-hidden="true">·</span>
+                <span>PostgreSQL</span><span aria-hidden="true">·</span>
+                <span>Docker</span><span aria-hidden="true">·</span>
+                <span>Git</span><span aria-hidden="true">·</span>
+                <span>Google Colab</span>
+              </div>
+            </div>
+
+            <div class="vline" aria-hidden="true"></div>
+
+            <div class="stats">
+              <div class="stat" data-reveal style="--d:2">
+                <div class="stat-num">2022</div>
+                <p>Năm bắt đầu ngành CNTT</p>
+              </div>
+              <div class="stat" data-reveal style="--d:3">
+                <div class="stat-num">06+</div>
+                <p>Dự án công khai trên GitHub</p>
+              </div>
+              <div class="stat" data-reveal style="--d:4">
+                <div class="stat-num">HUMG</div>
+                <p>Đại học Mỏ - Địa chất</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Featured Projects Section -->
+        <section class="sec sec-work" id="work" aria-labelledby="work-title">
+          <div class="wrap">
+            <div class="proj-head" data-reveal>
+              <div>
+                <span class="kicker">Tuyển tập dự án</span>
+                <h2 class="h2" id="work-title">Dự án <span class="mark">nổi bật</span></h2>
+                <svg class="scribble" viewBox="0 0 180 18" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M4 12 C 50 4, 110 4, 176 9"></path>
+                </svg>
+              </div>
+              <p>Các dự án thực tế về AI/ML, ứng dụng web, backend và di động trên GitHub. Bấm vào thẻ để xem Case Study hoặc bấm <b>GitHub ↗</b> để mở thẳng mã nguồn.</p>
+            </div>
+
+            <div class="tabs" role="group" aria-label="Lọc dự án theo lĩnh vực">
+              <button type="button" class="tab-btn is-on" data-filter="all" aria-pressed="true">Tất cả <sup>6</sup></button>
+              <button type="button" class="tab-btn" data-filter="ai" aria-pressed="false">AI &amp; ML <sup>3</sup></button>
+              <button type="button" class="tab-btn" data-filter="web" aria-pressed="false">Web &amp; Backend <sup>2</sup></button>
+              <button type="button" class="tab-btn" data-filter="mobile" aria-pressed="false">Mobile App <sup>1</sup></button>
+            </div>
+
+            <div class="pgrid">
+              <!-- 1. Smart Assessment AI -->
+              <div class="pitem" data-category="web" data-reveal style="--d:0">
+                <article class="pcard" style="--r:-1.6deg">
+                  <span class="tape" aria-hidden="true"></span>
+                  <div class="pcover">
+                    <div class="mock-api" aria-hidden="true">
+                      <div class="mock-win">
+                        <div class="mock-dots"><i></i><i></i><i></i><span>competency_assessment_and_analysis</span></div>
+                        <div class="mock-row"><b>WEB</b><span>Next.js · TypeScript UI</span><em>TSA/HSA</em></div>
+                        <div class="mock-row"><b>API</b><span>Java REST Services</span><em>BACKEND</em></div>
+                        <div class="mock-row"><b>DB</b><span>PostgreSQL + PL/pgSQL</span><em>SCHEMA</em></div>
+                        <div class="mock-row"><b>PY</b><span>Question Crawler Pipeline</span><em>EXTRACT</em></div>
+                      </div>
+                    </div>
+                    <span class="peek">Xem case study →</span>
+                  </div>
+
+                  <div class="pmeta">
+                    <div>
+                      <h3>Smart Assessment AI</h3>
+                      <p>Nền tảng đánh giá năng lực học sinh định hướng TSA/HSA</p>
+                    </div>
+                    <span class="go-icon" aria-hidden="true">→</span>
+                  </div>
+
+                  <div class="pcard-foot">
+                    <div class="ptags">
+                      <span>Next.js</span><span>Java</span><span>PostgreSQL</span><span>Python</span>
+                    </div>
+                    <a class="repo-link" href="https://github.com/NVTruong456838/competency_assessment_and_analysis" target="_blank" rel="noreferrer">GitHub ↗</a>
+                  </div>
+
+                  <button class="pc-btn" type="button" data-project="smart-assessment-ai" aria-label="Xem case study: Smart Assessment AI"></button>
+                </article>
+              </div>
+
+              <!-- 2. Multi-Label News Classification -->
+              <div class="pitem" data-category="ai" data-reveal style="--d:1">
+                <article class="pcard" style="--r:1.5deg">
+                  <span class="pin" aria-hidden="true"></span>
+                  <div class="pcover">
+                    <div class="mock-nlp" aria-hidden="true">
+                      <div class="mock-nlp-card">
+                        <small>NLP · VIETNAMESE MULTI-LABEL</small>
+                        <p>“Chính sách chuyển đổi số thúc đẩy phát triển kinh tế xanh và hạ tầng AI…”</p>
+                        <div class="mock-labels">
+                          <span>Công nghệ</span>
+                          <span>Kinh tế</span>
+                          <span>Xã hội</span>
+                        </div>
+                      </div>
+                    </div>
+                    <span class="peek">Xem case study →</span>
+                  </div>
+
+                  <div class="pmeta">
+                    <div>
+                      <h3>Multi-Label News Classification</h3>
+                      <p>Phân loại tin tức tiếng Việt đa nhãn với BiLSTM, BiGRU &amp; PhoBERT</p>
+                    </div>
+                    <span class="go-icon" aria-hidden="true">→</span>
+                  </div>
+
+                  <div class="pcard-foot">
+                    <div class="ptags">
+                      <span>PhoBERT</span><span>BiLSTM</span><span>BiGRU</span><span>NLP</span>
+                    </div>
+                    <a class="repo-link" href="https://github.com/NVTruong456838/multi_label_news_classification" target="_blank" rel="noreferrer">GitHub ↗</a>
+                  </div>
+
+                  <button class="pc-btn" type="button" data-project="multi-label-news" aria-label="Xem case study: Multi-Label News Classification"></button>
+                </article>
+              </div>
+
+              <!-- 3. SkyImage -->
+              <div class="pitem" data-category="web" data-reveal style="--d:2">
+                <article class="pcard" style="--r:1.2deg">
+                  <span class="tape" aria-hidden="true"></span>
+                  <div class="pcover">
+                    <div class="mock-gallery" aria-hidden="true">
+                      <div class="mock-photo"><i></i><span>SKY #01</span></div>
+                      <div class="mock-photo"><i></i><span>PAYPAL</span></div>
+                      <div class="mock-photo"><i></i><span>FLASK</span></div>
+                    </div>
+                    <span class="peek">Xem case study →</span>
+                  </div>
+
+                  <div class="pmeta">
+                    <div>
+                      <h3>SkyImage — Web bán ảnh</h3>
+                      <p>Ứng dụng chia sẻ, tương tác cộng đồng và mua bán ảnh qua PayPal</p>
+                    </div>
+                    <span class="go-icon" aria-hidden="true">→</span>
+                  </div>
+
+                  <div class="pcard-foot">
+                    <div class="ptags">
+                      <span>Python</span><span>Flask</span><span>SQLite</span><span>PayPal</span>
+                    </div>
+                    <a class="repo-link" href="https://github.com/NVTruong456838/SkyImage" target="_blank" rel="noreferrer">GitHub ↗</a>
+                  </div>
+
+                  <button class="pc-btn" type="button" data-project="skyimage" aria-label="Xem case study: SkyImage"></button>
+                </article>
+              </div>
+
+              <!-- 4. CaptchaSolver -->
+              <div class="pitem" data-category="ai" data-reveal style="--d:3">
+                <article class="pcard" style="--r:-1.4deg">
+                  <span class="pin is-blue" aria-hidden="true"></span>
+                  <div class="pcover">
+                    <div class="mock-cnn" aria-hidden="true">
+                      <div class="mock-captcha-box">7G4K9</div>
+                      <span class="mock-cnn-arrow">CNN →</span>
+                      <div class="mock-cnn-out">"7G4K9"</div>
+                    </div>
+                    <span class="peek">Xem case study →</span>
+                  </div>
+
+                  <div class="pmeta">
+                    <div>
+                      <h3>CaptchaSolver</h3>
+                      <p>Giải mã và nhận diện ký tự ảnh CAPTCHA bằng mạng CNN</p>
+                    </div>
+                    <span class="go-icon" aria-hidden="true">→</span>
+                  </div>
+
+                  <div class="pcard-foot">
+                    <div class="ptags">
+                      <span>Python</span><span>CNN</span><span>Deep Learning</span><span>CV</span>
+                    </div>
+                    <a class="repo-link" href="https://github.com/NVTruong456838/CaptchaSolver" target="_blank" rel="noreferrer">GitHub ↗</a>
+                  </div>
+
+                  <button class="pc-btn" type="button" data-project="captcha-solver" aria-label="Xem case study: CaptchaSolver"></button>
+                </article>
+              </div>
+
+              <!-- 5. Smart Bike Rental Prediction -->
+              <div class="pitem" data-category="ai" data-reveal style="--d:4">
+                <article class="pcard" style="--r:-1.1deg">
+                  <span class="tape" aria-hidden="true"></span>
+                  <div class="pcover">
+                    <div class="mock-chart" aria-hidden="true">
+                      <div class="mock-bars">
+                        <span style="height:36%"></span>
+                        <span style="height:58%"></span>
+                        <span style="height:74%"></span>
+                        <span class="peak" style="height:92%"></span>
+                        <span style="height:68%"></span>
+                        <span style="height:49%"></span>
+                      </div>
+                    </div>
+                    <span class="peek">Xem case study →</span>
+                  </div>
+
+                  <div class="pmeta">
+                    <div>
+                      <h3>Smart Bike Rental Prediction</h3>
+                      <p>Phân tích dữ liệu và dự báo nhu cầu thuê xe đạp theo thời tiết</p>
+                    </div>
+                    <span class="go-icon" aria-hidden="true">→</span>
+                  </div>
+
+                  <div class="pcard-foot">
+                    <div class="ptags">
+                      <span>Python</span><span>Jupyter</span><span>EDA</span><span>Regression</span>
+                    </div>
+                    <a class="repo-link" href="https://github.com/NVTruong456838/Smart-Bike-Rental-Prediction" target="_blank" rel="noreferrer">GitHub ↗</a>
+                  </div>
+
+                  <button class="pc-btn" type="button" data-project="bike-rental" aria-label="Xem case study: Smart Bike Rental Prediction"></button>
+                </article>
+              </div>
+
+              <!-- 6. Assignment Manager -->
+              <div class="pitem" data-category="mobile" data-reveal style="--d:5">
+                <article class="pcard" style="--r:1.6deg">
+                  <span class="pin" aria-hidden="true"></span>
+                  <div class="pcover">
+                    <div class="mock-board" aria-hidden="true">
+                      <div class="mock-sheet">
+                        <div class="mock-sheet-head">
+                          <span>ASSIGNMENT MANAGER</span>
+                          <span>FLUTTER · PROVIDER</span>
+                        </div>
+                        <div class="mock-task">
+                          <span>Hoàn thiện mô hình PhoBERT</span>
+                          <span class="badge done">Hoàn thành</span>
+                        </div>
+                        <div class="mock-task">
+                          <span>Tích hợp Localstore &amp; CRUD</span>
+                          <span class="badge">Đang làm</span>
+                        </div>
+                        <div class="mock-task">
+                          <span>Thiết lập DateTime Picker</span>
+                          <span class="badge">Deadline</span>
+                        </div>
+                      </div>
+                    </div>
+                    <span class="peek">Xem case study →</span>
+                  </div>
+
+                  <div class="pmeta">
+                    <div>
+                      <h3>Assignment Manager</h3>
+                      <p>Ứng dụng di động Flutter quản lý bài tập &amp; deadline với Localstore</p>
+                    </div>
+                    <span class="go-icon" aria-hidden="true">→</span>
+                  </div>
+
+                  <div class="pcard-foot">
+                    <div class="ptags">
+                      <span>Flutter</span><span>Dart</span><span>Provider</span><span>Localstore</span>
+                    </div>
+                    <a class="repo-link" href="https://github.com/NVTruong456838/assignment_manager" target="_blank" rel="noreferrer">GitHub ↗</a>
+                  </div>
+
+                  <button class="pc-btn" type="button" data-project="assignment-manager" aria-label="Xem case study: Assignment Manager"></button>
+                </article>
+              </div>
+            </div>
+
+            <div class="proj-more" data-reveal>
+              <a class="btn-sketch" href="https://github.com/NVTruong456838" target="_blank" rel="noreferrer">
+                Xem hồ sơ GitHub cá nhân
+                <svg width="20" height="14" viewBox="0 0 22 14" aria-hidden="true">
+                  <path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. Expertise / Services Section -->
+        <section class="sec" id="services" aria-labelledby="services-title">
+          <div class="wrap svc-grid">
+            <div class="paper-sh" data-reveal="left">
+              <div class="svc-intro">
+                <svg class="svc-clip" viewBox="0 0 46 60" aria-hidden="true">
+                  <path d="M6 20 H 40 V 30 H 6 Z" fill="var(--accent)"></path>
+                  <path d="M12 22 C 8 6, 38 6, 34 22 M16 28 L 12 56 M30 28 L 34 56" fill="none" stroke="#161513" stroke-linecap="round" stroke-width="3"></path>
+                </svg>
+                <div>
+                  <span class="kicker">Năng lực</span>
+                  <h2 class="h2 h2-s" id="services-title">Chuyên môn</h2>
+                  <p>Những lĩnh vực mình đang học tập, thực hành và phát triển chuyên sâu qua từng dự án.</p>
+                </div>
+                <svg class="svc-arrow" viewBox="0 0 120 60" aria-hidden="true">
+                  <path d="M6 40 C 30 10, 70 6, 108 26 M94 14 L 110 27 L 92 36"></path>
+                </svg>
+              </div>
+            </div>
+
+            <div class="paper-sh" data-reveal style="--d:1">
+              <article class="svc-card bg-y">
+                <span class="tape" aria-hidden="true"></span>
+                <span class="svc-no">01</span>
+                <svg class="svc-ico" viewBox="0 0 58 58" aria-hidden="true">
+                  <rect x="8" y="12" width="42" height="12" rx="3"></rect>
+                  <rect x="8" y="34" width="42" height="12" rx="3"></rect>
+                  <line x1="16" y1="18" x2="22" y2="18"></line>
+                  <line x1="16" y1="40" x2="22" y2="40"></line>
+                </svg>
+                <h3>Backend &amp; REST API</h3>
+                <p>Xây dựng hệ thống backend rõ ràng, chuẩn mô hình nhiều tầng và dễ mở rộng.</p>
+                <ul>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Spring Boot &amp; REST API</li>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Spring Data JPA &amp; MySQL</li>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Kiểm thử API bằng Postman</li>
+                </ul>
+                <a class="svc-lnk" href="#work">Xem dự án →</a>
+              </article>
+            </div>
+
+            <div class="paper-sh" data-reveal style="--d:2">
+              <article class="svc-card bg-b">
+                <span class="tape" aria-hidden="true"></span>
+                <span class="svc-no">02</span>
+                <svg class="svc-ico" viewBox="0 0 58 58" aria-hidden="true">
+                  <circle cx="29" cy="29" r="18"></circle>
+                  <circle cx="29" cy="29" r="6"></circle>
+                  <path d="M29 5 V 11 M29 47 V 53 M5 29 H 11 M47 29 H 53"></path>
+                </svg>
+                <h3>AI &amp; Machine Learning</h3>
+                <p>Nghiên cứu và thực hành các mô hình học máy hướng tới ứng dụng thông minh.</p>
+                <ul>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Python &amp; Google Colab</li>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Nền tảng Machine Learning</li>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Thực hành Deep Learning</li>
+                </ul>
+                <a class="svc-lnk" href="#process">Xem hành trình →</a>
+              </article>
+            </div>
+
+            <div class="paper-sh" data-reveal style="--d:3">
+              <article class="svc-card bg-p">
+                <span class="tape" aria-hidden="true"></span>
+                <span class="svc-no">03</span>
+                <svg class="svc-ico" viewBox="0 0 58 58" aria-hidden="true">
+                  <path d="M18 18 L 8 29 L 18 40 M40 18 L 50 29 L 40 40 M33 12 L 25 46"></path>
+                </svg>
+                <h3>Web, Mobile &amp; Software</h3>
+                <p>Phát triển ứng dụng web và di động hoàn chỉnh với kiến trúc rõ ràng và dễ bảo trì.</p>
+                <ul>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Flutter, Dart &amp; Localstore</li>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Python Flask, Next.js &amp; SQLite</li>
+                  <li><svg viewBox="0 0 18 18"><path d="M2 10 L 7 15 L 16 3"></path></svg>Git, GitHub &amp; Docker</li>
+                </ul>
+                <a class="svc-lnk" href="#work">Xem dự án →</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. Process, Experience & Education Section -->
+        <section class="sec sec-proc" id="process" aria-labelledby="process-title">
+          <div class="wrap">
+            <div data-reveal>
+              <span class="kicker">Cách làm việc &amp; Hành trình</span>
+              <h2 class="h2" id="process-title">Quy trình <span class="mark">4 bước</span></h2>
+            </div>
+
+            <div class="process-wrap" data-reveal>
+              <svg class="proc-line" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M10 30 C 120 0, 200 60, 330 28 S 560 0, 660 30 S 880 60, 990 26"></path>
+              </svg>
+
+              <ol class="steps">
+                <li class="step-card">
+                  <div class="step-dot">01</div>
+                  <h3>Phân tích</h3>
+                  <span class="hand">bài toán &amp; yêu cầu</span>
+                  <p>Tìm hiểu rõ mục tiêu nghiệp vụ, dữ liệu đầu vào/ra và phạm vi chức năng cần giải quyết.</p>
+                </li>
+                <li class="step-card">
+                  <div class="step-dot">02</div>
+                  <h3>Thiết kế</h3>
+                  <span class="hand">kiến trúc &amp; dữ liệu</span>
+                  <p>Thiết kế mô hình lớp OOP, lược đồ cơ sở dữ liệu MySQL và cấu trúc endpoint REST rõ ràng.</p>
+                </li>
+                <li class="step-card">
+                  <div class="step-dot">03</div>
+                  <h3>Phát triển</h3>
+                  <span class="hand">code &amp; tích hợp</span>
+                  <p>Triển khai code sạch theo mô hình nhiều tầng với Java, Spring Boot hoặc thử nghiệm mô hình Python.</p>
+                </li>
+                <li class="step-card">
+                  <div class="step-dot">04</div>
+                  <h3>Kiểm thử</h3>
+                  <span class="hand">tối ưu &amp; hoàn thiện</span>
+                  <p>Kiểm tra API qua Postman, xử lý ngoại lệ, quản lý phiên bản bằng Git/GitHub và rút kinh nghiệm.</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="journey-strip" data-reveal>
+              <article class="journey-item">
+                <small>2022 — 2027 · Học vấn</small>
+                <h4>Đại học Mỏ - Địa chất</h4>
+                <p>Công nghệ thông tin - chất lượng cao, tập trung lập trình, dữ liệu, Machine Learning và NLP.</p>
+              </article>
+              <article class="journey-item">
+                <small>05/2026 — Nay · Kinh nghiệm</small>
+                <h4>Smart Assessment AI</h4>
+                <p>AI Engineer / Full-stack Developer với Next.js, Spring Boot, PostgreSQL và Gemini AI.</p>
+              </article>
+              <article class="journey-item">
+                <small>Định hướng · Mục tiêu</small>
+                <h4>AI &amp; Software Engineering</h4>
+                <p>Phát triển chuyên sâu Machine Learning, Deep Learning và kỹ thuật phần mềm tạo sản phẩm thực tế.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. CV Section -->
+        <section class="sec sec-cv" id="cv" aria-labelledby="cv-title">
+          <div class="wrap">
+            <div class="cv-head" data-reveal>
+              <div>
+                <span class="kicker">Hồ sơ chuyên môn</span>
+                <h2 class="h2" id="cv-title">Curriculum <span class="mark">Vitae</span></h2>
+              </div>
+              <div class="cv-actions">
+                <a class="btn-sketch is-dark" href="2026_AI%20Course_NguyenVanTruong.pdf" download>
+                  Tải CV PDF
+                </a>
+                <a class="btn-sketch" href="2026_AI%20Course_NguyenVanTruong.pdf" target="_blank" rel="noreferrer">
+                  Xem CV gốc
+                </a>
+                <button class="btn-sketch" id="print-cv-btn" type="button">
+                  In CV
+                </button>
+              </div>
+            </div>
+
+            <div class="cv-sheet" data-reveal>
+              <header class="cv-sheet-head">
+                <div>
+                  <p class="cv-name">Nguyễn Văn Trường</p>
+                  <p class="cv-role">AI ENGINEER / SOFTWARE DEVELOPER</p>
+                </div>
+                <div class="cv-contact">
+                  <a href="tel:+84962957250">0962 957 250</a>
+                  <a href="mailto:nvtruong1401@gmail.com">nvtruong1401@gmail.com</a>
+                  <a href="https://github.com/NVTruong456838" target="_blank" rel="noreferrer">github.com/NVTruong456838</a>
+                  <span>Hà Nội</span>
+                </div>
+              </header>
+
+              <div class="cv-summary">
+                <h3>Mục tiêu nghề nghiệp</h3>
+                <p>Với nền tảng Machine Learning và xử lý dữ liệu lớn, hướng đến phát triển các giải pháp AI ứng dụng thực tiễn, có khả năng scale và phục vụ số đông. Mong muốn phát triển sâu về Deep Learning, Computer Vision, NLP và đóng góp lâu dài cho chiến lược AI của doanh nghiệp.</p>
+              </div>
+
+              <div class="cv-columns">
+                <div class="cv-main">
+                  <section class="cv-block">
+                    <h3>Kinh nghiệm làm việc</h3>
+                    <article class="cv-entry">
+                      <div class="cv-entry-head">
+                        <strong>Smart Assessment AI - Hệ thống đánh giá năng lực học sinh</strong>
+                        <time>05/2026 - Nay</time>
+                      </div>
+                      <em>AI Engineer / Full-stack Developer</em>
+                      <ul>
+                        <li>Thiết kế hệ thống đánh giá theo định hướng TSA/HSA, theo dõi và phân tích kết quả học tập.</li>
+                        <li>Phát triển RESTful API Spring Boot, quản lý dữ liệu PostgreSQL và tích hợp Gemini AI.</li>
+                        <li>Xây dựng giao diện Next.js cho quản lý, làm bài thi và trực quan hóa tiến độ học tập.</li>
+                      </ul>
+                    </article>
+                    <article class="cv-entry">
+                      <div class="cv-entry-head">
+                        <strong>Vietnamese Multi-label News Classification</strong>
+                        <time>06/2025 - 02/2026</time>
+                      </div>
+                      <em>AI / NLP / Machine Learning Engineer</em>
+                      <ul>
+                        <li>Xây dựng tập dữ liệu hơn 4.000 tin tức tiếng Việt đa nhãn.</li>
+                        <li>Huấn luyện và đối chiếu BiLSTM + Attention, Word2Vec và PhoBERT.</li>
+                      </ul>
+                    </article>
+                    <article class="cv-entry">
+                      <div class="cv-entry-head">
+                        <strong>CaptchaSolver - Nhận dạng CAPTCHA</strong>
+                        <time>02/2024 - 06/2024</time>
+                      </div>
+                      <em>Computer Vision / AI Engineer</em>
+                      <ul>
+                        <li>Xây dựng và huấn luyện CNN bằng Python, TensorFlow/Keras để nhận diện chuỗi CAPTCHA.</li>
+                      </ul>
+                    </article>
+                  </section>
+                </div>
+
+                <aside class="cv-side">
+                  <section class="cv-block">
+                    <h3>Học vấn</h3>
+                    <strong>Đại học Mỏ - Địa chất</strong>
+                    <p>2022 - 2027</p>
+                    <p>Công nghệ thông tin - chất lượng cao</p>
+                  </section>
+                  <section class="cv-block">
+                    <h3>Kỹ năng</h3>
+                    <p><strong>Ngôn ngữ:</strong> Python, Java, TypeScript, SQL</p>
+                    <p><strong>AI/ML:</strong> ML, Deep Learning, NLP, Computer Vision</p>
+                    <p><strong>Framework:</strong> PyTorch, TensorFlow/Keras, Spring Boot</p>
+                    <p><strong>Frontend:</strong> Angular, React, Next.js</p>
+                    <p><strong>Database:</strong> PostgreSQL, MySQL</p>
+                    <p><strong>Tools:</strong> Git, GitHub, VS Code, Jupyter</p>
+                  </section>
+                  <section class="cv-block">
+                    <h3>Hoạt động</h3>
+                    <strong>Hiến máu nhân đạo</strong>
+                    <p>Tình nguyện viên · 2023 - Nay</p>
+                  </section>
+                  <section class="cv-block">
+                    <h3>Sở thích</h3>
+                    <p>Đọc sách, chạy bộ, đi du lịch</p>
+                  </section>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. Contact Section -->
+        <section class="sec" id="contact" aria-labelledby="contact-title">
+          <div class="wrap contact-grid">
+            <div data-reveal="left">
+              <span class="kicker">Kết nối</span>
+              <h2 class="h2" id="contact-title">Hợp tác<br>cùng mình<span class="q-accent">?</span></h2>
+              <svg class="scribble wide" viewBox="0 0 180 18" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M4 12 C 50 4, 110 4, 176 9"></path>
+              </svg>
+              <p class="lead">
+                Bạn đang tìm kiếm thực tập sinh, cộng tác viên dự án hoặc muốn trao đổi về AI và phát triển phần mềm? Đừng ngại nhắn cho mình nhé.
+              </p>
+
+              <button class="mail-btn" id="copy-email-btn" type="button">
+                <svg viewBox="0 0 26 26" aria-hidden="true">
+                  <rect x="3" y="6" width="20" height="14" rx="2"></rect>
+                  <path d="M3 8 L 13 15 L 23 8"></path>
+                </svg>
+                <span data-copy-label>Sao chép email</span>
+                <span class="mail-addr">nvtruong1401@gmail.com</span>
+              </button>
+
+              <div class="socials">
+                <span class="lbl">Hoặc kết nối qua:</span>
+                <a class="soc-link" href="https://github.com/NVTruong456838" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a class="soc-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=nvtruong1401@gmail.com" target="_blank" rel="noreferrer">Gửi Email ↗</a>
+                <a class="soc-link" href="tel:+84962957250">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"></path>
+                  </svg>
+                  0962 957 250
+                </a>
+              </div>
+            </div>
+
+            <div class="paper-sh" data-reveal="right">
+              <div class="notebook">
+                <span class="tape" aria-hidden="true"></span>
+                <form id="contact-form" novalidate>
+                  <h3>Gửi lời nhắn nhanh</h3>
+
+                  <div class="field">
+                    <label for="f-name">Tên của bạn</label>
+                    <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Ví dụ: Minh Anh" required>
+                  </div>
+
+                  <div class="field">
+                    <label for="f-email">Email</label>
+                    <input id="f-email" name="email" type="email" autocomplete="email" placeholder="email@domain.com">
+                  </div>
+
+                  <div class="field">
+                    <label for="f-type">Chủ đề</label>
+                    <select id="f-type" name="type">
+                      <option value="Cơ hội thực tập">Cơ hội thực tập</option>
+                      <option value="Dự án Backend / Java">Dự án Backend / Java</option>
+                      <option value="Trao đổi AI & Machine Learning">Trao đổi AI &amp; Machine Learning</option>
+                      <option value="Khác">Khác</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="f-msg">Lời nhắn</label>
+                    <textarea id="f-msg" name="msg" rows="3" placeholder="Chia sẻ ngắn gọn về dự án hoặc cơ hội bạn muốn trao đổi…" required></textarea>
+                  </div>
+
+                  <button class="btn-sketch is-dark" type="submit">
+                    Gửi lời nhắn
+                    <svg width="20" height="14" viewBox="0 0 22 14" aria-hidden="true">
+                      <path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+
+                  <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="site-foot">
+        <div class="wrap">
+          <div class="foot-in">
+            <a class="logo" href="#top">
+              <b>Nguyễn Văn Trường</b>
+              <span>PORTFOLIO</span>
+            </a>
+
+            <ul class="foot-links">
+              <li><a href="#about">Giới thiệu</a></li>
+              <li><a href="#work">Dự án</a></li>
+              <li><a href="#services">Chuyên môn</a></li>
+              <li><a href="#process">Quy trình</a></li>
+              <li><a href="#cv">CV</a></li>
+              <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+
+            <a class="to-top" href="#top" aria-label="Lên đầu trang">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 17 V 3 M4 9 L 10 3 L 16 9"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="foot-big" aria-hidden="true">NGUYỄN VĂN TRƯỜNG</div>
+
+          <div class="foot-copy">
+            <span>© <span id="current-year">2026</span> Nguyễn Văn Trường.</span>
+            <span>nvtruong1401@gmail.com · 0962 957 250 · Hà Nội, Việt Nam</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Case Study Modal -->
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-bg" data-modal-close></div>
+      <div class="modal-card">
+        <button class="modal-x" type="button" data-modal-close aria-label="Đóng cửa sổ">×</button>
+        <span class="modal-cat" data-modal-cat>Backend</span>
+        <h3 id="modal-title" data-modal-title>Tên dự án</h3>
+        <p class="modal-sub" data-modal-sub></p>
+
+        <div class="modal-meta">
+          <div>
+            <small>Vai trò</small>
+            <strong data-modal-role></strong>
+          </div>
+          <div>
+            <small>Công nghệ</small>
+            <strong data-modal-stack></strong>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <h4>Bối cảnh &amp; Mục tiêu</h4>
+          <p data-modal-context></p>
+
+          <h4>Điểm triển khai chính</h4>
+          <ul data-modal-highlights></ul>
+        </div>
+
+        <div class="modal-actions">
+          <a class="btn-sketch is-dark" data-modal-repo href="https://github.com/NVTruong456838" target="_blank" rel="noreferrer">
+            Xem mã nguồn trên GitHub ↗
+          </a>
+          <button class="btn-sketch" type="button" data-modal-close>Đóng lại</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
